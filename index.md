@@ -10,6 +10,9 @@
 - [[핵심-맥락.md]] — 브랜드·카피·이미지·금기 규칙의 단일 진실 공급원 (Source of Truth)
 - [[CLAUDE.md]] — 위키 운영 규칙 (Claude의 작업 지침)
 
+## 담당자 (서브에이전트)
+- [[.claude/agents/mogrami-product-dev]] — 모그라미(Skinism·Zero Panty) 제품개발 담당자: 신제품 기획·소싱/OEM·VOC 개선·광고 소구 연계
+
 ## 브랜드
 - [[wiki/브랜드/천비누솝]] — 한방 스킨케어·안티에이징, 40-50대 여성 (소스 0건)
 - [[wiki/브랜드/Skinism]] — 모그라미 남성 언더웨어, 갓생·편안함 (소스 0건)
